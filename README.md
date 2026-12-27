@@ -2,8 +2,6 @@
 
 # Hi 👋, I'm Burhanuddin Dahodwala
 
-![Profile Views](https://komarev.com/ghpvc/?username=<your-username>&color=0e75b6&style=flat-square)
-
 I'm passionate about building cloud data pipelines, distributed systems, and search engines.
 
 - 💡 Always exploring new technologies and open to collaboration!
