@@ -16,8 +16,8 @@ I'm passionate about building cloud data pipelines, distributed systems, and sea
 
 ### 📊 GitHub Stats
 
-![Burhan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=burhan-dahod&show_icons=true&theme=tokyonight&hide_border=true)
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=burhan-dahod&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=burhan-dahod&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=burhan-dahod&theme=tokyonight)
 
 Let's collaborate! 🚀
